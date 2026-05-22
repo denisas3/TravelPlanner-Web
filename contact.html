@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - TravelFlow</title>
+    <link rel="stylesheet" href="css/style-responsive.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="logo-box">
+        <a href="page01.html">
+            <img src="images/logo.png" alt="TravelFlow Logo" width="100" height="50">
+        </a>
+        <h1>TravelFlow</h1>
+    </div>
+</header>
+
+<nav class="menu">
+    <a href="page01.html" class="icon-home">Acasă</a>
+    <a href="sejur.html" class="icon-sejur">Sejururi</a>
+    <a href="dashboard_oferte.html" class="icon-dashboard">Oferte</a>
+    <a href="inregistrare_proprietati.html" class="icon-prop">Înregistrează proprietate</a>
+    <a href="contact.html" class="icon-contact">Contact</a>
+</nav>
+
+<main class="content">
+    <h2>Contactează-ne</h2>
+
+    <form id="contact-form" action="#" method="post" class="styled-form">
+        <fieldset>
+            <legend><b>Formular de contact</b></legend>
+
+            <label for="nume-contact">Nume complet:</label>
+            <input type="text" id="nume-contact" name="nume-contact" required>
+
+            <label for="email-contact">Email:</label>
+            <input type="email" id="email-contact" name="email-contact" required>
+
+            <label for="subiect">Subiect:</label>
+            <input type="text" id="subiect" name="subiect">
+
+            <label for="mesaj">Mesaj:</label>
+            <textarea id="mesaj" name="mesaj" rows="6"></textarea>
+
+            <input type="submit" value="Trimite mesajul">
+        </fieldset>
+    </form>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 TravelFlow</p>
+    <p>Email: contact@travelflow.com</p>
+</footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/forms.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Înregistrare proprietate - TravelFlow</title>
+  <link rel="stylesheet" href="css/style-responsive.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="logo-box">
+    <a href="page01.html">
+      <img src="images/logo.png" alt="TravelFlow Logo" width="100" height="50">
+    </a>
+    <h1>TravelFlow</h1>
+  </div>
+</header>
+
+<nav class="menu">
+  <a href="page01.html" class="icon-home">Acasă</a>
+  <a href="sejur.html" class="icon-sejur">Sejururi</a>
+  <a href="dashboard_oferte.html" class="icon-dashboard">Oferte</a>
+  <a href="inregistrare_proprietati.html" class="icon-prop">Înregistrează proprietate</a>
+  <a href="contact.html" class="icon-contact">Contact</a>
+</nav>
+
+<main class="content">
+  <h2>Înregistrează o proprietate</h2>
+
+  <p>
+    Pentru mai multe informații despre înscriere,
+    <a href="pasi_proprietate.html" title="Vezi pașii">vezi pașii de înregistrare aici</a>.
+  </p>
+
+  <form id="property-form" action="confirmare_inregistrare.html" method="post" class="styled-form">
+    <fieldset>
+      <legend><b>Date personale</b></legend>
+
+      <label for="name">Nume:</label>
+      <input type="text" id="name" name="name" size="30" required>
+
+      <label for="surname">Prenume:</label>
+      <input type="text" id="surname" name="surname" size="30" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" size="30" required>
+
+      <label for="phone">Telefon:</label>
+      <input type="text" id="phone" name="phone" size="20">
+
+      <label for="birth">Data nașterii:</label>
+      <input type="date" id="birth" name="birth">
+
+      <p><b>Gen:</b></p>
+      <label><input type="radio" name="gender" value="male"> Masculin</label>
+      <label><input type="radio" name="gender" value="female"> Feminin</label>
+      <label><input type="radio" name="gender" value="other"> Altul</label>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>Date despre proprietate</b></legend>
+
+      <label for="property_name">Nume proprietate:</label>
+      <input type="text" id="property_name" name="property_name" size="40" required>
+
+      <label for="judet">Județ:</label>
+      <select id="judet" name="judet" required>
+        <option value="">Selectează județul</option>
+        <option value="Bucuresti">București</option>
+        <option value="Cluj">Cluj</option>
+        <option value="Constanta">Constanța</option>
+        <option value="Brasov">Brașov</option>
+      </select>
+
+      <label for="localitate">Localitate:</label>
+      <select id="localitate" name="localitate" required>
+        <option value="">Selectează localitatea</option>
+      </select>
+
+      <label for="type">Tip proprietate:</label>
+      <select name="type" id="type">
+        <option value="hotel">Hotel</option>
+        <option value="apartment">Apartament</option>
+        <option value="villa">Vilă</option>
+        <option value="guesthouse">Pensiune</option>
+      </select>
+
+      <p><b>Facilități:</b></p>
+      <label><input type="checkbox" name="wifi"> WiFi</label>
+      <label><input type="checkbox" name="parking"> Parcare</label>
+      <label><input type="checkbox" name="breakfast"> Mic dejun inclus</label>
+      <label><input type="checkbox" id="pool" name="pool"> Piscină</label>
+
+      <label for="rooms">Număr camere:</label>
+      <input type="number" id="rooms" name="rooms" min="1">
+
+      <label for="description">Descriere proprietate:</label>
+      <textarea id="description" name="description" cols="40" rows="5"></textarea>
+    </fieldset>
+
+    <input type="submit" value="Înregistrează proprietatea">
+  </form>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 TravelFlow</p>
+</footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/forms.js"></script>
+
+</body>
+</html>
